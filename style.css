@@ -678,6 +678,6 @@ body {
 /* Text fields keep the I-beam and the resize grip keeps its resize arrow. */
 html, body, a, button,
 .icon, .start-menu-item, .win98-titlebar, .win98-titlebar-btn, .sol-card {
-  cursor: url("assets/cursor.png") 2 2, auto;
-  cursor: -webkit-image-set(url("assets/cursor.png") 1x, url("assets/cursor@2x.png") 2x) 2 2, auto;
+  cursor: url("assets/cursor.png") 1 1, auto;
+  cursor: -webkit-image-set(url("assets/cursor.png") 1x, url("assets/cursor@2x.png") 2x) 1 1, auto;
 }
